@@ -1,3 +1,4 @@
+
 package pos;
 
 import javax.swing.*;
@@ -47,8 +48,8 @@ public class POSApplication {
                 try (ResultSet r = s.executeQuery()) {
                     if (r.next()) {
                         currentUser = "ADMIN".equals(r.getString("role"))
-                                ? new admin(r.getInt("id"), r.getString("username"))
-                                : new cashier(r.getInt("id"), r.getString("username"));
+                                ? new Admin(r.getInt("id"), r.getString("username"))
+                                : new Cashier(r.getInt("id"), r.getString("username"));
 
                         f.dispose();
                         showDashboard();

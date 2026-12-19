@@ -1,13 +1,13 @@
 package pos;
 
-public class cashier extends User {
+public class Cashier extends User {
 
-    public cashier(int id, String username) {
+    public Cashier(int id, String username) {
         super(id, username, "CASHIER");
     }
 
     @Override
     public String getWelcomeMessage() {
-        return "Welcome, Cashier " + getusername();
+        return "Welcome, Cashier " + getUsername();
     }
 }

@@ -7,4 +7,3 @@ public class NoDiscount implements DiscountPolicy {
         return 0.0;
     }
 }
- 

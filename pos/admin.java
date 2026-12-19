@@ -1,13 +1,13 @@
 package pos;
 
-public class admin extends User {
+public class Admin extends User {
 
-    public admin(int id, String username) {
+    public Admin(int id, String username) {
         super(id, username, "ADMIN");
     }
 
     @Override
     public String getWelcomeMessage() {
-        return "Welcome, Administrator " + getusername();
+        return "Welcome, Administrator " + getUsername();
     }
-} 
+}
